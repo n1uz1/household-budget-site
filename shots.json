@@ -1,0 +1,22 @@
+[
+  {
+    "file": "screenshots/1-dashboard.jpg",
+    "route": "#/",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "screenshots/2-transactions.jpg",
+    "route": "#/transactions",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "screenshots/3-bills.jpg",
+    "route": "#/bills",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "screenshots/4-dashboard-phone.jpg",
+    "route": "#/",
+    "viewport": { "width": 390, "height": 844 }
+  }
+]
